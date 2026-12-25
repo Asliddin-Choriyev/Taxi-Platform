@@ -1,0 +1,16 @@
+{
+  "short_name": "AndijonTaksi",
+  "name": "Andijon Mahalliy Taksi Agregatori",
+  "icons": [
+    {
+      "src": "/taxi-icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#f59e0b",
+  "display": "standalone",
+  "orientation": "portrait"
+}

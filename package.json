@@ -1,0 +1,20 @@
+{
+  "name": "andijon-taxi-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Taxi Aggregation Platform - Uzbekistan (Andijan Pilot)",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspace=backend && npm run build --workspace=frontend",
+    "test": "npm run test --workspace=backend",
+    "seed": "npm run seed --workspace=backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

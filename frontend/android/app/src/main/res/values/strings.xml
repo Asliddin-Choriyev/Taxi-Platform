@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Andijon Taksi</string>
+    <string name="title_activity_main">Andijon Taksi</string>
+    <string name="package_name">uz.andijontaxi.app</string>
+    <string name="custom_url_scheme">uz.andijontaxi.app</string>
+</resources>
